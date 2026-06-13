@@ -1,5 +1,9 @@
 Day 1 learning git
+
 Learning Merging
+
+Learning Branching
+
 Topics:
 -- git init
 -- git add
