@@ -1,1 +1,5 @@
 Day 1 learning git
+Topics:
+-- git init
+-- git add
+-- git commit -m ""
